@@ -15,7 +15,7 @@ When looking for already existing bots, I found these code repos, both seemingly
 
 * [Claudia Bot Builder](https://claudiajs.com/claudia-bot-builder.html) as bot framework, deploying as AWS Lambda.
 * [Jest](https://jestjs.io/) as testing framework.
-* [AWS SimpleDB](https://aws.amazon.com/simpledb/) for storage of state? _Preferrably something lightweight that's easy from an AWS Lambda._
+* [AWS SimpleDB](https://aws.amazon.com/simpledb/) or [DynamoDB](https://aws.amazon.com/dynamodb/) for storage of state? _Preferrably something lightweight that's easy from an AWS Lambda._
 
 
 # Iteration 1 – MVP
