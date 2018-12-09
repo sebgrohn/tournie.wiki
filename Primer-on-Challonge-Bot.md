@@ -20,13 +20,13 @@ When looking for already existing bots, I found these code repos, both seemingly
 
 # Iteration 1 – MVP
 
-## User actions
+**User actions**
 
 * Link Challonge user ↔ Slack user
 * Show open match(es) (all tournaments), including opponent (Slack user + tournament display name), time of “opening”
 * Report score on open match
 
-## Admin actions
+**Admin actions**
 
 These might be needed, as there’s no way to query a Challonge user the tournament s/he participates in:
 * Link created tournament to Slack (channel?)
@@ -34,7 +34,7 @@ These might be needed, as there’s no way to query a Challonge user the tournam
 
 An alternative approach could be to just search all open tournaments for a Challonge organization.
 
-## Bot state necessary
+**Bot state**
 
 * Mapping Challonge user ↔ Slack user
 * Mapping tournament(s?) ↔ Slack (channel), if not using alternative approach
@@ -42,22 +42,22 @@ An alternative approach could be to just search all open tournaments for a Chall
 
 # Iteration 2 – Deadlines per round
 
-## User actions
+**User actions**
 
 * Query deadline for open match(es)
 
-## Admin actions
+**Admin actions**
 
 * Set deadlines for rounds
 
-## Bot state necessary
+**Bot state**
 
 * Deadline per tournament and round
 
 
-# Nice to have – CAN I HAZ IT ALL?
+# Nice to have
 
-## User tournament actions
+**User tournament actions**
 
 These actions are available in Slack channel with already linked tournament(?s).
 * Sign up for tournament (before it is started)
@@ -65,27 +65,23 @@ These actions are available in Slack channel with already linked tournament(?s).
 * Mark inactive in tournament (when it is in progress)
 * List currently open matches (in all tournaments linked to channel)
 * Report score on currently open match (when tournament is in progress)
-
-**Bonus:**
 * Set display name for tournament
 * Show participants for tournament (Slack user + tournament display name, standings if available)
 
 **Also:** it would be nice if the above was available in conversation with Slack bot, for all linked tournaments regardless of Slack channel.
 
-## Admin actions
+**Admin actions**
 
 * Link created tournament to Slack channel
 * Unlink tournament from Slack channel
-
-**Bonus:**
 * Start tournament
 * Finalize tournament
 
-## Bot actions
+**Bot actions**
 
 * Announce as deadlines approach, ping users of unplayed matches. _Can this be done with a AWS lambda?_
 
-## Bot state necessary
+**Bot state**
 
 * Mapping tournament(s?) ↔ Slack channel
 * Mapping Challonge user ↔ tournament participant (not strictly needed but can give better performance)
